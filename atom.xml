@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>NBrain Open-Source Releases</title>
+  <id>https://nbrain-studio.github.io/</id>
+  <updated>2026-12-06T01:30:00Z</updated>
+  <entry>
+    <title>NBrain 8-Language Sovereign MENA Compliance, Clinical AI &amp; WebMCP Wave</title>
+    <id>https://nbrain-studio.github.io/#wave-2026-12</id>
+    <link href="https://nbrain-studio.github.io/"/>
+    <updated>2026-12-06T01:30:00Z</updated>
+    <summary>Launched Go (pkg.go.dev), TypeScript/jsDelivr, W3C WebMCP, Swift SPM, UAE NABIDH FHIR, and MedCore CephTrace SDKs with FAIR CodeMeta/RO-Crate metadata.</summary>
+  </entry>
+</feed>

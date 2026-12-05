@@ -1,0 +1,16 @@
+# NBrain Open-Source Documentation Hub (nbrain-studio.github.io)
+
+> Official open-source documentation hub of NBrain (https://nbra.in), founded by Eng. Nadeem Mohamed Badr El-Din (https://nadeembadr.com/about/, ORCID 0009-0005-5836-2631).
+
+## Multi-Language SDKs
+- Go E-Invoicing (pkg.go.dev): https://pkg.go.dev/github.com/NBrain-Studio/nbrain-mena-einvoice-go
+- Go Clinical AI (pkg.go.dev): https://pkg.go.dev/github.com/NBrain-Studio/nbrain-clinical-ai-go
+- TypeScript/Edge E-Invoicing (jsDelivr): https://cdn.jsdelivr.net/gh/NBrain-Studio/nbrain-mena-einvoice-ts@v1.0.0/dist/index.mjs
+- W3C WebMCP Browser Toolkit (jsDelivr): https://cdn.jsdelivr.net/gh/NBrain-Studio/nbrain-webmcp-kit@v1.0.0/dist/index.mjs
+- Swift 5.9+ SPM: https://github.com/NBrain-Studio/nbrain-mena-einvoice-swift
+- Python UAE NABIDH/Malaffi/Riayati: https://github.com/NBrain-Studio/nbrain-uae-nabidh-fhir
+- Python MedCore CephTrace Geometry & Calibration: https://github.com/NBrain-Studio/nbrain-cephtrace-geo
+- Official ZATCA MCP Server: https://github.com/NBrain-Studio/nbrain-zatca-mcp
+
+## Founder Scholarly Archive
+https://nadeembadr00.github.io/

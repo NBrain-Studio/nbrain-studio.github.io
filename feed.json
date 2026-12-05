@@ -1,0 +1,15 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "NBrain Open-Source Releases",
+  "home_page_url": "https://nbrain-studio.github.io/",
+  "feed_url": "https://nbrain-studio.github.io/feed.json",
+  "items": [
+    {
+      "id": "nbrain-wave-2026-12",
+      "url": "https://nbrain-studio.github.io/",
+      "title": "NBrain Multi-Language SDKs & Clinical Interoperability Wave",
+      "content_text": "Go pkg.go.dev, TypeScript jsDelivr, W3C WebMCP, Swift SPM, UAE NABIDH FHIR, and MedCore CephTrace.",
+      "date_published": "2026-12-06T01:30:00Z"
+    }
+  ]
+}
