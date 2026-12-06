@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nbrain-studio.github.io/schemas/cephtrace-29.schema.json",
+  "title": "MedCore CephTrace 29-Landmark Float64 Input Contract",
+  "type": "object",
+  "required": [
+    "mm_per_pixel",
+    "landmarks"
+  ],
+  "properties": {
+    "mm_per_pixel": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "landmarks": {
+      "type": "object"
+    }
+  }
+}

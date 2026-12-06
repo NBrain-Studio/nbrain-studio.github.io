@@ -1,0 +1,45 @@
+{
+  "openrpc": "1.3.2",
+  "info": {
+    "title": "NBrain Sovereign Compliance JSON-RPC / MCP Contract",
+    "version": "1.0.0"
+  },
+  "methods": [
+    {
+      "name": "zatca.encodeQr",
+      "params": [
+        {
+          "name": "vatNumber",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        }
+      ],
+      "result": {
+        "name": "tlvBase64",
+        "schema": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "name": "cephtrace.analyze",
+      "params": [
+        {
+          "name": "mmPerPixel",
+          "required": true,
+          "schema": {
+            "type": "number"
+          }
+        }
+      ],
+      "result": {
+        "name": "report",
+        "schema": {
+          "type": "object"
+        }
+      }
+    }
+  ]
+}

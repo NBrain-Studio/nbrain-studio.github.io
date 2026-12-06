@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nbrain-studio.github.io/schemas/nphies-claim.schema.json",
+  "title": "NBrain Saudi CHI NPHIES HL7 FHIR R4 Message Bundle",
+  "type": "object",
+  "required": [
+    "resourceType",
+    "type",
+    "entry"
+  ],
+  "properties": {
+    "resourceType": {
+      "const": "Bundle"
+    },
+    "type": {
+      "const": "message"
+    },
+    "entry": {
+      "type": "array",
+      "minItems": 2
+    }
+  }
+}

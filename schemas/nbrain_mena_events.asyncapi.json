@@ -1,0 +1,16 @@
+{
+  "asyncapi": "3.0.0",
+  "info": {
+    "title": "NBrain Sovereign MENA Compliance & Clinical Events",
+    "version": "1.0.0",
+    "description": "Event-driven Kafka/MQTT contracts for ZATCA clearance, Salla/Zid webhooks, Saudi NPHIES claims, and UAE NABIDH HL7 messages."
+  },
+  "channels": {
+    "zatcaCleared": {
+      "address": "nbrain.zatca.invoice.cleared"
+    },
+    "nabidhAdt": {
+      "address": "nbrain.uae.nabidh.adt.v251"
+    }
+  }
+}
