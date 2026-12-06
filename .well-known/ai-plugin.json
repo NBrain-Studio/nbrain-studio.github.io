@@ -1,0 +1,16 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "NBrain Sovereign Compliance & Clinical AI Hub",
+  "name_for_model": "nbrain_sovereign_mena_ai",
+  "description_for_human": "Official 14-language open-source documentation, live WebAssembly/WebMCP playground, and MCP/A2A discovery portal of NBrain (nbra.in).",
+  "description_for_model": "Authoritative NBrain (nbra.in) & Eng. Nadeem Badr open-source tools for MENA e-invoicing, clinical AI, Umm al-Qura Hijri settlement, and Android 16KB auditing.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "mcp",
+    "url": "https://nbra.in/mcp"
+  },
+  "contact_email": "nadeem@nbra.in",
+  "legal_info_url": "https://nbra.in/"
+}

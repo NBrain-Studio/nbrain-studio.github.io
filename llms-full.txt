@@ -14,3 +14,11 @@
 
 ## Founder Scholarly Archive
 https://nadeembadr00.github.io/
+
+
+## Wave 2 Live Playground, WASM, C++20, Kong Lua, Ruby, Terraform & 5 Go pkg.go.dev Modules
+- Live WebAssembly + W3C WebMCP Playground: https://nbrain-studio.github.io/playground/
+- Arabic Docs Hub: https://nbrain-studio.github.io/ar/
+- A2A v1.0 Agent Card: https://nbrain-studio.github.io/.well-known/agent-card.json
+- MCP Server Card: https://nbrain-studio.github.io/.well-known/mcp/server-card.json
+- W3C DID: https://nbrain-studio.github.io/.well-known/did.json

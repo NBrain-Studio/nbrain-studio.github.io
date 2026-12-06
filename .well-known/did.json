@@ -1,0 +1,30 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1"
+  ],
+  "id": "did:web:nbrain-studio.github.io",
+  "alsoKnownAs": [
+    "https://nadeembadr.com/about/",
+    "https://nbra.in/",
+    "https://orcid.org/0009-0005-5836-2631",
+    "https://github.com/NBrain-Studio",
+    "https://github.com/NadeemBadr00"
+  ],
+  "service": [
+    {
+      "id": "did:web:nbrain-studio.github.io#agent-card",
+      "type": "A2AAgentCard",
+      "serviceEndpoint": "https://nbrain-studio.github.io/.well-known/agent-card.json"
+    },
+    {
+      "id": "did:web:nbrain-studio.github.io#mcp",
+      "type": "MCPServerCard",
+      "serviceEndpoint": "https://nbrain-studio.github.io/.well-known/mcp/server-card.json"
+    },
+    {
+      "id": "did:web:nbrain-studio.github.io#llms",
+      "type": "LLMsContext",
+      "serviceEndpoint": "https://nbrain-studio.github.io/llms-full.txt"
+    }
+  ]
+}
